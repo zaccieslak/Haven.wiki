@@ -6,3 +6,9 @@ They are listed in the following categories:
 - [Tank](#tank)
 - [Healing](#healing)
 - [Utility](#utility)
+
+
+***
+
+#### Damage
+
