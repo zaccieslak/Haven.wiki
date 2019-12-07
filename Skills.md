@@ -1,4 +1,4 @@
-This page contains a list of skills that [Cleric](#anchors-in-markdown)
+This page contains a list of skills that [Cleric](#cleric)
 
 
 
