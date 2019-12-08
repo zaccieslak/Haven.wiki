@@ -14,6 +14,10 @@ There are three available archetypes of classes available to players in Haven:
 
 This page will explain the different categories of classes that alters the archetypes to become unique classes within the archetype. 
 
+There are different class-trees for each class. Some archetypes will converge, while others will never see each other. This creates a diverse and unique skill-set for everyone to explore and to master.
+
+All base classes will be available to all players. There are specialty classes that can be purchased from [Haven's Store](http://havenmc.tebex.io/category/1451218)
+
 
 
 #### **DPS** 
@@ -36,7 +40,7 @@ DPS Classes:
 
 Warriors laugh in the face of archers and wizards. Able to wear medium and heavy armor pieces, warriors smirk at their foes as they charge towards them. Armed with duel axes, warriors are menacing at close range. Able to reliably deal [AoE](#aoe) damage while regaining health based off of damage inflicted, warriors are a welcome addition to any team. 
 
-Utility DPS
+Utility DPS (Off-Tank)
 Main Hand: Brutal Axe
 Off Hand: Brutal Hatchet
 Armors: Medium and Heavy
@@ -102,3 +106,12 @@ Armors: Light and Medium
 ***
 
 #### Tank
+Tanks are the frontline that separate their squishy DPS and healers from monsters that would make a quick meal out of them. Tanks are usually unappreciated, but Aphexia forbid that a tank doesn't do their job; the party would be wiped. Armed with medium to heavy armor, tanks can withstand a barrage of attacks.
+
+There are three sub-types of tanks associated with Haven.
+There are direct-damage tanks and drain-tanks.
+
+Direct-damage tanks rely on their heavy armor and skills to drastically reduce the amount of damage taken. They are the true front-line of any party, able to take on bigger pulls than any other sub-type in Haven.
+
+Drain-tanks are classes that utilize skills specifically designed for draining the health of enemies. Their specialty is healing from the damage they inflict. Although not as rigorous as their counter-parts, drain-tanks boast higher damage and vitality levels than direct-damage tanks.
+
