@@ -23,6 +23,7 @@ You are out exploring and find a Priest's Holy Staff that you want to use, but y
 For a full extensive class tree diagram, open [this](https://www.youtube.com/watch?v=dQw4w9WgXcQ) in a new tab (CTRL+click)
 
 
+***
 
 #### **DPS** 
 DPS classes specialize in dealing damage. 
