@@ -42,7 +42,7 @@ DPS Classes:
 
 ##### Warrior
 
-Warriors laugh in the face of archers and wizards. Able to wear medium and heavy armor pieces, warriors smirk at their foes as they charge towards them. Armed with duel axes, warriors are menacing at close range. Able to reliably deal [AoE](#aoe) damage while regaining health based off of damage inflicted, warriors are a welcome addition to any team. 
+Warriors laugh in the face of archers and wizards. Able to wear medium and heavy armor pieces, warriors smirk at their foes as they charge towards them. Armed with duel axes, warriors are menacing at close range. Able to reliably deal AoE damage while regaining health based off of damage inflicted, warriors are a welcome addition to any team. 
 
 Utility DPS (Off-Tank)
 Main Hand: Brutal Axe
