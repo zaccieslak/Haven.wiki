@@ -29,7 +29,7 @@ The Utility DPS. Utility DPS classes have sustained damage. They may have a DoT 
 
 DPS Classes:
 - [Warrior](#warrior)
-- [Fire Mage](#firemage)
+- [Fire Mage](#fire_mage)
 - [Archer](#archer)
 
 ##### Warrior: Utlity DPS
