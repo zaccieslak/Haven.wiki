@@ -135,18 +135,18 @@ Off-Hand: Arming Sword
 Armors: Medium and Heavy
 
 Skills:
-1.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
+1. j
+2. j
+3. kj
+4. jh
+5. j
+6. k
+7. h
+8. h
+9. g
+10. g
+11. g
+12. g
 
 #### Guardian
 
