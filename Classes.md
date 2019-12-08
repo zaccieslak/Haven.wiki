@@ -36,6 +36,7 @@ DPS Classes:
 
 Warriors laugh in the face of archers and wizards. Able to wear medium and heavy armor pieces, warriors smirk at their foes as they charge towards them. Armed with duel axes, warriors are menacing at close range. Able to reliably deal [AoE](#aoe) damage while regaining health based off of damage inflicted, warriors are a welcome addition to any team. 
 
+Utility DPS
 Main Hand: Brutal Axe
 Off Hand: Brutal Hatchet
 Armors: Medium and Heavy
@@ -48,14 +49,41 @@ Armors: Medium and Heavy
 5. Leap: The warrior leaps to the target location; Deals "x" damage upon arrival.
 6. Whirlwind: The warrior spins their axes around them; Deals "x" damage in a 360 degree area for 4 seconds. Heals the warrior for 20% of the damage done.
 7. Berserk: The warrior grows mad with rage; Blinds the warrior for 10 seconds, but increases damage done and movement speed by "x" and "y" for 5 seconds.
-8. 
-9.
-10.
-11.
-12.
+8. Hardened Skin: The warrior tenses their body, making them resilient to damage; Decreases damage done to caster by "x" percent for 10 seconds.
+9. Axe Throw: The warrior steadies their aim, then releases their deadly axe; Deals "x" damage. Range = 8 Blocks
+10. Brutal Throw: The warrior stuns the target for "x" seconds, then throws them "y" distance (velocity and damage increase with level of skill).
+11. Rage: The warrior's rage seeps into fellow allies; Increases allies' damage by "x" percent for 8 seconds. 
+12. Endeavor: The warrior holds onto their life, if just for a while; The warrior cannot drop below 1 heart for 3 seconds after casting this skill.
 
 ##### Fire-Mage
 Magicians are one of the most prominent classes to roam Haven. Utilizing magic that was given to them by the deities, magicians pride themselves in masters of their elements. The fire mage has honed their attunement of destruction, paying homage to Velia for her Flame through the disaster they cause. 
+
+DoT DPS
+Main Hand: Fire Staff
+Off Hand: Flame Tome
+Armors: Light
+
+###### Skills:
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
+12. 
+
+##### Archer
+To master a bow is to master patience. The archer understands that a well-aimed shot can fell the mightiest of beasts. Although often made fun of by classes like the warrior or cleric, the archer delivers deadly damage at a safe distance. 
+
+Burst DPS
+Main Hand: Longbow
+Off Hand: Quiver
+Armors: Light and Medium
 
 ###### Skills:
 1.
@@ -71,9 +99,6 @@ Magicians are one of the most prominent classes to roam Haven. Utilizing magic t
 11.
 12.
 
-
-
-
-
 ***
 
+#### Tank
