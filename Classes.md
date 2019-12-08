@@ -8,6 +8,6 @@ Be sure to find the class that you like and don't hesitate to request/brainstorm
 
 There are three available archetypes of classes available to players in Haven:
 
-[DPS](#dps)
-[Tank](#tank)
-[Healer](#healer)
+* [DPS](#dps)
+* [Tank](#tank)
+* [Healer](#healer)
