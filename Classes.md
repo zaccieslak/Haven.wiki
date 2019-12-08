@@ -27,7 +27,7 @@ Burst DPS are classes that unload massive amounts of damage in short amounts of 
 There is a third DPS sub-type that falls into a niche play-style: 
 The Utility DPS. Utility DPS classes have sustained damage. They may have a DoT or a burst ability, but their specialization is supplying themselves and their teammates with buffs to increase their damage. Utility DPS classes are most often known as "off" classes - that is, "off-healers" or "off-tanks". They can fulfill the role of a dps, tank, or healer, depending on their move-set. Not fitting into the archetypes, the Utility DPS provides their team with highly sought after buffs.
 
-#### Warrior:
+### Warrior:
 
 
 
