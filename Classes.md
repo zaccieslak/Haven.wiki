@@ -16,7 +16,7 @@ This page will explain the different categories of classes that alters the arche
 
 There are different class-trees for each class. Some archetypes will converge, while others will never see each other. This creates a diverse and unique skill-set for everyone to explore and to master.
 
-All base classes will be available to all players. There are specialty classes that can be purchased from [Haven's Store](http://havenmc.tebex.io/category/1451218)
+All base classes will be available to all players. There are specialty classes that can be purchased from [Haven's Store](http://havenmc.tebex.io/category/1451218 "CTRL+click to open in new tab")
 
 
 
