@@ -149,7 +149,47 @@ Skills:
 12. g
 
 #### Guardian
+Guardians are the protectors of the weak. Their protective abilities not only keep themselves alive, but allow them to simultaneously safeguard their allies. Honor through humility, the guardians are the unsung heroes of the team; taking damage that would wipe the entire team all to themselves.
 
-Guardians are the protectors of the weak
+Direct-Damage Tank
+Main Hand: Broadsword
+Off-Hand: Shield
+Armors: Heavy
+
+##### Skills:
+1. g
+2. u
+3. a
+4. r
+5. d
+6. i
+7. a
+8. n
+9. s
+10. k
+11. i
+12. l
+
+#### Harbinger
+Harbingers rely on stealing the life force from their enemies. All damage they deal translates to healing for themselves. Wielding two blades, their prerogative is to deal damage to stay alive. Useful in AoE situations, Harbingers call upon Snix's powers to wither and exchange the vitality of their foes for their own.
+
+Drain-Tank
+Main Hand: Estoc
+Off-Hand: Dirk
+Armors: Medium
+
+##### Skills:
+1. H
+2. a
+3. r
+4. b
+5. i
+6. n
+7. g
+8. e
+9. r
+10. s
+11. k
+12. i
 
 
