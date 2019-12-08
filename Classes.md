@@ -15,8 +15,12 @@ There are three available archetypes of classes available to players in Haven:
 This page will explain the different categories of classes that alters the archetypes to become unique classes within the archetype. 
 
 There are different class-trees for each class. Some archetypes will converge, while others will never see each other. This creates a diverse and unique skill-set for everyone to explore and to master.
+All base classes will be available to all players. There are specialty classes that can be purchased from [Haven's Store](http://havenmc.tebex.io/category/1451218 "CTRL+click to open in new tab").
 
-All base classes will be available to all players. There are specialty classes that can be purchased from [Haven's Store](http://havenmc.tebex.io/category/1451218 "CTRL+click to open in new tab")
+Classes allow players to be able to use weapons/armors and skills/spells that are tied to specific classes/weapons. Say for example:
+You are out exploring and find a Priest's Holy Staff that you want to use, but you're a Berserker (Parent class of Warrior). You won't be able to use the Holy Staff, since you haven't unlocked the Priest class. Let's say that you found a DreadKnight's Lance. Since DreadKnight is a parent class to Warrior, Berserker, Paladin, and Knight, a Berserker and a Knight would be able to obtain the DreadKnight class much quicker than a Priest since they share that class in their tree.
+
+For a full extensive class tree diagram, open [this](https://www.youtube.com/watch?v=dQw4w9WgXcQ) in a new tab (CTRL+click)
 
 
 
