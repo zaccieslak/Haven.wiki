@@ -29,7 +29,7 @@ The Utility DPS. Utility DPS classes have sustained damage. They may have a DoT 
 
 DPS Classes:
 - [Warrior](#warrior)
-- [Fire Mage](#firemage)
+- [Fire Mage](#fire-mage)
 - [Archer](#archer)
 
 ##### Warrior
@@ -54,7 +54,7 @@ Armors: Medium and Heavy
 11.
 12.
 
-##### Fire Mage
+##### Fire-Mage
 Magicians are one of the most prominent classes to roam Haven. Utilizing magic that was given to them by the deities, magicians pride themselves in masters of their elements. The fire mage has honed their attunement of destruction, paying homage to Velia for her Flame through the disaster they cause. 
 
 ###### Skills:
