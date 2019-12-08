@@ -27,7 +27,50 @@ Burst DPS are classes that unload massive amounts of damage in short amounts of 
 There is a third DPS sub-type that falls into a niche play-style: 
 The Utility DPS. Utility DPS classes have sustained damage. They may have a DoT or a burst ability, but their specialization is supplying themselves and their teammates with buffs to increase their damage. Utility DPS classes are most often known as "off" classes - that is, "off-healers" or "off-tanks". They can fulfill the role of a dps, tank, or healer, depending on their move-set. Not fitting into the archetypes, the Utility DPS provides their team with highly sought after buffs.
 
-##### Warrior:
+DPS Classes:
+- [Warrior](#warrior)
+- [Fire Mage](#fire mage)
+- [Archer](#archer)
+
+##### Warrior: Utlity DPS
+
+Warriors laugh in the face of archers and wizards. Able to wear medium and heavy armor pieces, warriors smirk at their foes as they charge towards them. Armed with duel axes, warriors are menacing at close range. Able to reliably deal [AoE](#aoe) damage while regaining health based off of damage inflicted, warriors are a welcome addition to any team. 
+
+Main Hand: Brutal Axe
+Off Hand: Brutal Hatchet
+Armors: Medium and Heavy
+
+###### Skills: 
+1. Brutal Strike: The warrior strikes their foe with their axe; Basic Auto Attack. Deals "x" damage based on level of skill.
+2. Cleave: The warrior recklessly swings their axes in front of them; 180 degree AoE that deals "x" damage and causes all enemies hit to suffer "y" damage per second for 5 seconds.
+3. Rend: The warrior hits a vital point on the enemy, causing them to bleed; Deals "x" initial damage and a continuous DoT for "y" damage over 10 seconds.
+4. Grit: The warrior's spirit revitalizes them; Heals "x" damage over 8 seconds.
+5. Leap: The warrior leaps to the target location; Deals "x" damage upon arrival.
+6. Whirlwind: The warrior spins their axes around them; Deals "x" damage in a 360 degree area for 4 seconds. Heals the warrior for 20% of the damage done.
+7. Berserk: The warrior grows mad with rage; Blinds the warrior for 10 seconds, but increases damage done and movement speed by "x" and "y" for 5 seconds.
+8. 
+9.
+10.
+11.
+12.
+
+##### Fire Mage: Burst DPS
+Magicians are one of the most prominent classes to roam Haven. Utilizing magic that was given to them by the deities, magicians pride themselves in masters of their elements. The fire mage has honed their attunement of destruction, paying homage to Velia for her Flame through the disaster they cause. 
+
+###### Skills:
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+
 
 
 
