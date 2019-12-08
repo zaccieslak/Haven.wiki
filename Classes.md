@@ -113,9 +113,43 @@ Armors: Light and Medium
 Tanks are the frontline that separate their squishy DPS and healers from monsters that would make a quick meal out of them. Tanks are usually unappreciated, but Aphexia forbid that a tank doesn't do their job; the party would be wiped. Armed with medium to heavy armor, tanks can withstand a barrage of attacks.
 
 There are three sub-types of tanks associated with Haven.
-There are direct-damage tanks and drain-tanks.
+There are Utility Tanks, Direct-damage tanks, Drain-tanks.
 
-Direct-damage tanks rely on their heavy armor and skills to drastically reduce the amount of damage taken. They are the true front-line of any party, able to take on bigger pulls than any other sub-type in Haven.
+Utility tanks are much like Utility DPS and Utility Healers. They offer another aspect aside form their archetype; typically in the form of another class. Flexible in their role, they can fill the gap if a team member is lacking damage or healing. Utility tanks lack the survivability of direct-damage and drain-tanks, but with a good team behind them, they can truly shine.
 
-Drain-tanks are classes that utilize skills specifically designed for draining the health of enemies. Their specialty is healing from the damage they inflict. Although not as rigorous as their counter-parts, drain-tanks boast higher damage and vitality levels than direct-damage tanks.
+Direct-damage tanks rely on their heavy armor and skills to drastically reduce the amount of damage taken. They are the true front-line of any party, able to take on bigger pulls than any other sub-type in Haven. Direct-damage tanks should always be ready to shield and provide defensive buffs that can swing the tide of the fight.
+
+Drain-tanks are classes that utilize skills specifically designed for draining the health of enemies. Their specialty is healing from the damage they inflict. Although not as rigorous as their counter-parts, drain-tanks boast higher damage and vitality levels than direct-damage and utility tanks.
+
+Tank Classes:
+- [Knight](#knight)
+- [Guardian](#guardian)
+- [Harbinger](#harbinger)
+
+#### Knight
+A hybrid of sorts, the knight's kit allows them to be highly mobile without sacrificing their defenses. Trained in the arts of combat, they fight with duel swords and medium to heavy armor. Fighting honorably and never underestimating their opponents, knights are true masters of the battlefield.
+
+Utility Tank
+Main Hand: Bastard Sword
+Off-Hand: Arming Sword
+Armors: Medium and Heavy
+
+Skills:
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+
+#### Guardian
+
+Guardians are the protectors of the weak
+
 
