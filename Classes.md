@@ -45,10 +45,10 @@ DPS Classes:
 
 Warriors laugh in the face of archers and wizards. Able to wear medium and heavy armor pieces, warriors smirk at their foes as they charge towards them. Armed with duel axes, warriors are menacing at close range. Able to reliably deal AoE damage while regaining health based off of damage inflicted, warriors are a welcome addition to any team. 
 
-Utility DPS (Off-Tank)
-Main Hand: Brutal Axe
-Off Hand: Brutal Hatchet
-Armors: Medium and Heavy
+- Utility DPS (Off-Tank)
+- Main Hand: Brutal Axe
+- Off Hand: Brutal Hatchet
+- Armors: Medium and Heavy
 
 ###### Skills: 
 1. Brutal Strike: The warrior strikes their foe with their axe; Basic Auto Attack. Deals "x" damage based on level of skill.
@@ -67,10 +67,10 @@ Armors: Medium and Heavy
 ##### Fire-Mage
 Magicians are one of the most prominent classes to roam Haven. Utilizing magic that was given to them by the deities, magicians pride themselves in masters of their elements. The fire mage has honed their attunement of destruction, paying homage to Velia for her Flame through the disaster they cause. 
 
-DoT DPS
-Main Hand: Fire Staff
-Off Hand: Flame Tome
-Armors: Light
+- DoT DPS
+- Main Hand: Fire Staff
+- Off Hand: Flame Tome
+- Armors: Light
 
 ###### Skills:
 1. 
@@ -130,10 +130,10 @@ Tank Classes:
 #### Knight
 A hybrid of sorts, the knight's kit allows them to be highly mobile without sacrificing their defenses. Trained in the arts of combat, they fight with duel swords and medium to heavy armor. Fighting honorably and never underestimating their opponents, knights are true masters of the battlefield.
 
-Utility Tank
-Main Hand: Bastard Sword
-Off-Hand: Arming Sword
-Armors: Medium and Heavy
+- Utility Tank
+- Main Hand: Bastard Sword
+- Off-Hand: Arming Sword
+- Armors: Medium and Heavy
 
 Skills:
 1. j
@@ -152,10 +152,10 @@ Skills:
 #### Guardian
 Guardians are the protectors of the weak. Their protective abilities not only keep themselves alive, but allow them to simultaneously safeguard their allies. Honor through humility, the guardians are the unsung heroes of the team; taking damage that would wipe the entire team all to themselves.
 
-Direct-Damage Tank
-Main Hand: Broadsword
-Off-Hand: Shield
-Armors: Heavy
+- Direct-Damage Tank
+- Main Hand: Broadsword
+- Off-Hand: Shield
+- Armors: Heavy
 
 ##### Skills:
 1. g
@@ -174,10 +174,10 @@ Armors: Heavy
 #### Harbinger
 Harbingers rely on stealing the life force from their enemies. All damage they deal translates to healing for themselves. Wielding two blades, their prerogative is to deal damage to stay alive. Useful in AoE situations, Harbingers call upon Snix's powers to wither and exchange the vitality of their foes for their own.
 
-Drain-Tank
-Main Hand: Estoc
-Off-Hand: Dirk
-Armors: Medium
+- Drain-Tank
+- Main Hand: Estoc
+- Off-Hand: Dirk
+- Armors: Medium
 
 ##### Skills:
 1. H
