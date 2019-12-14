@@ -62,7 +62,7 @@ Warriors laugh in the face of archers and wizards. Able to wear medium and heavy
 9. Axe Throw: The warrior steadies their aim, then releases their deadly axe; Deals "x" damage. Range = 8 Blocks
 10. Brutal Throw: The warrior stuns the target for "x" seconds, then throws them "y" distance (velocity and damage increase with level of skill).
 11. Rage: The warrior's rage seeps into fellow allies; Increases allies' damage by "x" percent for 8 seconds. 
-12. Endeavor: The warrior holds onto their life, if just for a while; The warrior cannot drop below 1 heart for 3 seconds after casting this skill.
+12. Endeavor: The warrior holds onto their life, if just for a while; The warrior cannot die for 5 seconds after casting this skill (They should be healed immediately after casting this).
 
 ##### Fire-Mage
 Magicians are one of the most prominent classes to roam Haven. Utilizing magic that was given to them by the deities, magicians pride themselves in masters of their elements. The fire mage has honed their attunement of destruction, paying homage to Velia for her Flame through the disaster they cause. 
