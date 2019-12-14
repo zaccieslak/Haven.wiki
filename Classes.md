@@ -55,7 +55,7 @@ Warriors laugh in the face of archers and wizards. Able to wear medium and heavy
 2. Cleave: The warrior recklessly swings their axes in front of them; 180 degree AoE that deals "x" damage and causes all enemies hit to suffer "y" damage per second for 5 seconds.
 3. Rend: The warrior hits a vital point on the enemy, causing them to bleed; Deals "x" initial damage and a continuous DoT for "y" damage over 10 seconds.
 4. Grit: The warrior's spirit revitalizes them; Heals 30% of the warrior's total health over 8 seconds.
-5. Leap: The warrior leaps to the target location; Deals "x" damage upon arrival.
+5. Flame Leap: The warrior leaps to the target location; Deals "x" damage after a 3 second delay in a 4 block radius. Sets enemies on fire for 5 seconds who are hit by the AoE.
 6. Whirlwind: The warrior spins their axes around them; Deals "x" damage in a 360 degree area for 4 seconds. Heals the warrior for 20% of the damage done.
 7. Berserk: The warrior grows mad with rage; Blinds the warrior for 10 seconds, but increases damage done and movement speed by "x" and "y" for 5 seconds.
 8. Hardened Skin: The warrior tenses their body, making them resilient to damage; Decreases damage done to caster by "x" percent for 10 seconds.
