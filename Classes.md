@@ -61,7 +61,7 @@ Warriors laugh in the face of archers and wizards. Able to wear medium and heavy
 8. Hardened Skin: The warrior tenses their body, making them resilient to damage; Decreases damage done to caster by "x" percent for 10 seconds.
 9. Axe Throw: The warrior steadies their aim, then releases their deadly axe; Deals "x" damage. Range = 8 Blocks
 10. Brutal Throw: The warrior stuns the target for "x" seconds, then throws them "y" distance (velocity and damage increase with level of skill).
-11. Rage: The warrior's rage seeps into fellow allies; Increases allies' damage by "x" percent for 8 seconds. 
+11. Rage: The warrior's rage seeps into fellow allies; Increases allies' melee damage by "x" for 10 seconds. 
 12. Endeavor: The warrior holds onto their life, if just for a while; The warrior cannot die for 5 seconds after casting this skill (They should be healed immediately after casting this).
 
 ##### Fire-Mage
