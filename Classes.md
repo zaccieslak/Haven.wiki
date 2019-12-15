@@ -89,10 +89,10 @@ Magicians are one of the most prominent classes to roam Haven. Utilizing magic t
 ##### Archer
 To master a bow is to master patience. The archer understands that a well-aimed shot can fell the mightiest of beasts. Although often made fun of by classes like the warrior or cleric, the archer delivers deadly damage at a safe distance. 
 
-Burst DPS
-Main Hand: Longbow
-Off Hand: Quiver
-Armors: Light and Medium
+- Burst DPS
+- Main Hand: Longbow
+- Off Hand: Quiver
+- Armors: Light and Medium
 
 ###### Skills:
 1.
